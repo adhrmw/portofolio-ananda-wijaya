@@ -1,18 +1,14 @@
-# sv
+# Ananda Dharma Wijaya - Portfolio
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+> The Art of Decision Making.
 
-## Creating a project
+This is the personal portfolio website of **Ananda Dharma Wijaya**, a Project Manager based in Yogyakarta.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Tech Stack
 
-```sh
-# create a new project in the current directory
-npx sv create
-
-# create a new project in my-app
-npx sv create my-app
-```
+- **Framework**: [SvelteKit](https://kit.svelte.dev)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com)
+- **Language**: [TypeScript](https://www.typescriptlang.org)
 
 ## Developing
 
@@ -34,5 +30,3 @@ npm run build
 ```
 
 You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.

@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--color-primary: #f9f506;
+	--color-background-light: #f8f8f5;
+	--color-background-dark: #23220f;
+	--color-ink-dark: #181811;
+	--color-ink-light: #f5f5f0;
+
+	--font-display: 'Spline Sans', 'Noto Sans', sans-serif;
+
+	--radius: 1rem;
+	--radius-lg: 2rem;
+	--radius-xl: 3rem;
+	--radius-full: 9999px;
+}
+
+@utility highlight-marker {
+	background: linear-gradient(120deg, #f9f506 0%, #f9f506 100%);
+	background-repeat: no-repeat;
+	background-size: 100% 40%;
+	background-position: 0 88%;
+	display: inline;
+}
+
+@utility editorial-grid {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	border-left: 1px solid rgba(0, 0, 0, 0.1);
+	border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+@utility grid-line-b {
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+@utility grid-line-r {
+	border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
